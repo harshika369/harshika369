@@ -6,7 +6,7 @@ I enjoy learning by building — working with cloud infrastructure, containers, 
 
 > *This GitHub is a record of my journey — the projects I build, the concepts I explore, the challenges I solve, and the skills I continue to develop.*
 
-🌐 **Portfolio:** harshika-devops.online
+🌐 **Portfolio:** https://harshika-devops.online/
 
 ---
 
